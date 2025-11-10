@@ -1,0 +1,11 @@
+../Core/Src/main.c:80:6:send_uart	16	static
+../Core/Src/main.c:124:5:main	120	static
+../Core/Src/main.c:320:6:SystemClock_Config	128	static
+../Core/Src/main.c:365:13:SystemPower_Config	8	static
+../Core/Src/main.c:390:13:MX_ICACHE_Init	8	static
+../Core/Src/main.c:422:13:MX_USART2_UART_Init	8	static
+../Core/Src/main.c:470:13:MX_GPIO_Init	48	static
+../Core/Src/main.c:527:17:GetPage	24	static
+../Core/Src/main.c:550:17:GetBank	16	static
+../Core/Src/main.c:565:6:HAL_TIM_PeriodElapsedCallback	16	static
+../Core/Src/main.c:583:6:Error_Handler	4	static,ignoring_inline_asm

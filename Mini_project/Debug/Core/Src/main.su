@@ -1,0 +1,14 @@
+../Core/Src/main.c:124:5:main	296	static,ignoring_inline_asm
+../Core/Src/main.c:339:6:SystemClock_Config	128	static
+../Core/Src/main.c:384:13:SystemPower_Config	8	static
+../Core/Src/main.c:408:13:MX_ICACHE_Init	8	static
+../Core/Src/main.c:440:13:MX_USART2_UART_Init	8	static
+../Core/Src/main.c:488:13:MX_GPIO_Init	40	static
+../Core/Src/main.c:541:6:stepper_set_pins	24	static
+../Core/Src/main.c:550:6:stepper_step_once	32	static
+../Core/Src/main.c:572:6:rotate_steps_blocking	24	static
+../Core/Src/main.c:587:6:send_uart_msg_from_main	16	static
+../Core/Src/main.c:592:6:HAL_UART_RxCpltCallback	16	static,ignoring_inline_asm
+../Core/Src/main.c:644:6:HAL_GPIO_EXTI_Callback	16	static,ignoring_inline_asm
+../Core/Src/main.c:667:6:HAL_TIM_PeriodElapsedCallback	16	static
+../Core/Src/main.c:685:6:Error_Handler	4	static,ignoring_inline_asm

@@ -1,0 +1,10 @@
+12:05:47 **** Incremental Build of configuration Debug for project FingerPrint_Module_Test ****
+make -j8 all 
+arm-none-eabi-size  FingerPrint_Module_Test.elf 
+   text	   data	    bss	    dec	    hex	filename
+  32863	    104	   2272	  35239	   89a7	FingerPrint_Module_Test.elf
+Finished building: default.size.stdout
+ 
+
+12:05:47 Build Finished. 0 errors, 0 warnings. (took 218ms)
+

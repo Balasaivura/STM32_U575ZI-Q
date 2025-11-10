@@ -1,0 +1,14 @@
+../Core/Src/main.c:124:5:main	28
+../Core/Src/main.c:339:6:SystemClock_Config	4
+../Core/Src/main.c:384:13:SystemPower_Config	2
+../Core/Src/main.c:408:13:MX_ICACHE_Init	3
+../Core/Src/main.c:440:13:MX_USART2_UART_Init	5
+../Core/Src/main.c:488:13:MX_GPIO_Init	1
+../Core/Src/main.c:541:6:stepper_set_pins	1
+../Core/Src/main.c:550:6:stepper_step_once	2
+../Core/Src/main.c:572:6:rotate_steps_blocking	2
+../Core/Src/main.c:587:6:send_uart_msg_from_main	1
+../Core/Src/main.c:592:6:HAL_UART_RxCpltCallback	7
+../Core/Src/main.c:644:6:HAL_GPIO_EXTI_Callback	2
+../Core/Src/main.c:667:6:HAL_TIM_PeriodElapsedCallback	2
+../Core/Src/main.c:685:6:Error_Handler	1

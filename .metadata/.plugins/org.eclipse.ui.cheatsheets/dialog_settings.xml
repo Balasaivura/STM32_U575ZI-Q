@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="CheatSheetCategoryBasedSelectionDialog">
+		<item key="CheatSheetCategoryBasedSelectionDialog.STORE_SELECTED_CHEATSHEET_ID" value="org.eclipse.cdt-doc.cheatsheet.cdt_import_project"/>
+		<item key="CheatSheetCategoryBasedSelectionDialog.STORE_RADIO_SELECTION" value="1"/>
+		<item key="CheatSheetCategoryBasedSelectionDialog.STORE_CHEATSHEET_FILENAME" value=""/>
+		<item key="CheatSheetCategoryBasedSelectionDialog.STORE_CHEATSHEET_URL" value=""/>
+		<item key="DIALOG_X_ORIGIN" value="521"/>
+		<item key="DIALOG_Y_ORIGIN" value="0"/>
+		<item key="DIALOG_WIDTH" value="330"/>
+		<item key="DIALOG_HEIGHT" value="621"/>
+		<item key="DIALOG_FONT_NAME" value="1|Ubuntu Sans|11.0|0|GTK|1|"/>
+		<list key="CheatSheetCategoryBasedSelectionDialog.STORE_EXPANDED_CATEGORIES_ID">
+			<item value="C/C++ Development"/>
+		</list>
+	</section>
+</section>

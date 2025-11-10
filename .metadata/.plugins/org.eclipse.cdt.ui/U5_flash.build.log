@@ -1,0 +1,48 @@
+14:54:07 **** Incremental Build of configuration Debug for project U5_flash ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m33 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32U575xx -c -I../Core/Inc -I../Drivers/STM32U5xx_HAL_Driver/Inc -I../Drivers/STM32U5xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32U5xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv5-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:181:61: warning: passing argument 3 of 'HAL_FLASH_Program' makes integer from pointer without a cast [-Wint-conversion]
+  181 |     if (HAL_FLASH_Program(FLASH_TYPEPROGRAM_BURST, Address, ptr) == HAL_OK)
+      |                                                             ^~~
+      |                                                             |
+      |                                                             char *
+In file included from ../Core/Inc/stm32u5xx_hal_conf.h:324,
+                 from ../Drivers/STM32U5xx_HAL_Driver/Inc/stm32u5xx_hal.h:29,
+                 from ../Core/Inc/main.h:30,
+                 from ../Core/Src/main.c:22:
+../Drivers/STM32U5xx_HAL_Driver/Inc/stm32u5xx_hal_flash.h:889:87: note: expected 'uint32_t' {aka 'long unsigned int'} but argument is of type 'char *'
+  889 | HAL_StatusTypeDef  HAL_FLASH_Program(uint32_t TypeProgram, uint32_t Address, uint32_t DataAddress);
+      |                                                                              ~~~~~~~~~^~~~~~~~~~~
+../Core/Src/main.c:220:46: warning: format '%X' expects argument of type 'unsigned int', but argument 2 has type 'uint32_t' {aka 'long unsigned int'} [-Wformat=]
+  220 |           printf("\r\nMismatch at address 0x%X\r\n", Address);
+      |                                             ~^       ~~~~~~~
+      |                                              |       |
+      |                                              |       uint32_t {aka long unsigned int}
+      |                                              unsigned int
+      |                                             %lX
+../Core/Src/main.c: In function 'usr_temp':
+../Core/Src/main.c:471:21: warning: passing argument 2 of 'memset' makes integer from pointer without a cast [-Wint-conversion]
+  471 |         memset(cmd, NULL, 30);
+      |                     ^~~~
+      |                     |
+      |                     void *
+In file included from ../Core/Src/main.c:26:
+/opt/st/stm32cubeide_1.19.0/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.linux64_1.0.0.202410170706/tools/arm-none-eabi/include/string.h:33:26: note: expected 'int' but argument is of type 'void *'
+   33 | void *   memset (void *, int, size_t);
+      |                          ^~~
+arm-none-eabi-gcc -o "U5_flash.elf" @"objects.list"   -mcpu=cortex-m33 -T"/home/aratek/Downloads/U5_flash/STM32U575ZITXQ_FLASH.ld" --specs=nosys.specs -Wl,-Map="U5_flash.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv5-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+/opt/st/stm32cubeide_1.19.0/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.linux64_1.0.0.202410170706/tools/bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/bin/ld: warning: U5_flash.elf has a LOAD segment with RWX permissions
+Finished building target: U5_flash.elf
+ 
+arm-none-eabi-size  U5_flash.elf 
+arm-none-eabi-objdump -h -S U5_flash.elf  > "U5_flash.list"
+   text	   data	    bss	    dec	    hex	filename
+  33943	    144	   3392	  37479	   9267	U5_flash.elf
+Finished building: default.size.stdout
+ 
+Finished building: U5_flash.list
+ 
+
+14:54:09 Build Finished. 0 errors, 4 warnings. (took 2s.165ms)
+

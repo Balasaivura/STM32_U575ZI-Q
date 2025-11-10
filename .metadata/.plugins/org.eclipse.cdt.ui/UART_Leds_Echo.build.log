@@ -1,0 +1,10 @@
+11:29:56 **** Incremental Build of configuration Debug for project UART_Leds_Echo ****
+make -j8 all 
+arm-none-eabi-size  UART_Leds_Echo.elf 
+   text	   data	    bss	    dec	    hex	filename
+  30888	     37	   2024	  32949	   80b5	UART_Leds_Echo.elf
+Finished building: default.size.stdout
+ 
+
+11:29:56 Build Finished. 0 errors, 0 warnings. (took 225ms)
+

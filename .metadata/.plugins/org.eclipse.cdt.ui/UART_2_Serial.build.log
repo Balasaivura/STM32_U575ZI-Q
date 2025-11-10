@@ -1,0 +1,10 @@
+10:30:52 **** Incremental Build of configuration Debug for project UART_2_Serial ****
+make -j8 all 
+arm-none-eabi-size  UART_2_Serial.elf 
+   text	   data	    bss	    dec	    hex	filename
+  36516	    132	   2308	  38956	   982c	UART_2_Serial.elf
+Finished building: default.size.stdout
+ 
+
+10:30:53 Build Finished. 0 errors, 0 warnings. (took 146ms)
+

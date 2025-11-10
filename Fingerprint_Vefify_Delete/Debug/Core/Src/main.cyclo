@@ -1,0 +1,12 @@
+../Core/Src/main.c:77:9:A600_Execute_Command	6
+../Core/Src/main.c:135:19:Verify_Finger	5
+../Core/Src/main.c:197:19:Delete_Finger	3
+../Core/Src/main.c:241:5:main	2
+../Core/Src/main.c:339:6:SystemClock_Config	4
+../Core/Src/main.c:384:13:SystemPower_Config	2
+../Core/Src/main.c:409:13:MX_ICACHE_Init	3
+../Core/Src/main.c:441:13:MX_USART2_UART_Init	5
+../Core/Src/main.c:489:13:MX_USART3_UART_Init	5
+../Core/Src/main.c:537:13:MX_GPIO_Init	1
+../Core/Src/main.c:611:6:HAL_TIM_PeriodElapsedCallback	2
+../Core/Src/main.c:629:6:Error_Handler	1

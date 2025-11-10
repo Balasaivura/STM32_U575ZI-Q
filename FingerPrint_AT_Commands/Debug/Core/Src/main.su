@@ -1,0 +1,15 @@
+../Core/Src/main.c:79:9:A600_Execute_Command	32	static
+../Core/Src/main.c:137:19:Enroll_New_Finger	704	static
+../Core/Src/main.c:215:10:Get_Enrolled_Count	184	static
+../Core/Src/main.c:255:20:Get_Enrolled_List	192	static
+../Core/Src/main.c:292:10:is_id_used	24	static
+../Core/Src/main.c:316:10:find_first_free_id	24	static
+../Core/Src/main.c:337:5:main	120	static
+../Core/Src/main.c:425:6:SystemClock_Config	128	static
+../Core/Src/main.c:470:13:SystemPower_Config	8	static
+../Core/Src/main.c:495:13:MX_ICACHE_Init	8	static
+../Core/Src/main.c:527:13:MX_USART2_UART_Init	8	static
+../Core/Src/main.c:575:13:MX_USART3_UART_Init	8	static
+../Core/Src/main.c:623:13:MX_GPIO_Init	48	static
+../Core/Src/main.c:697:6:HAL_TIM_PeriodElapsedCallback	16	static
+../Core/Src/main.c:715:6:Error_Handler	4	static,ignoring_inline_asm

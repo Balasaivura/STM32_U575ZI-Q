@@ -1,0 +1,10 @@
+18:38:37 **** Incremental Build of configuration Debug for project Button_Toggle ****
+make -j8 all 
+arm-none-eabi-size  Button_Toggle.elf 
+   text	   data	    bss	    dec	    hex	filename
+  13132	     33	   1660	  14825	   39e9	Button_Toggle.elf
+Finished building: default.size.stdout
+ 
+
+18:38:38 Build Finished. 0 errors, 0 warnings. (took 217ms)
+

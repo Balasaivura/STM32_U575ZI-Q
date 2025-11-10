@@ -1,0 +1,10 @@
+18:03:50 **** Incremental Build of configuration Debug for project FLASH_EraseProgram ****
+make -j8 all 
+arm-none-eabi-size  FLASH_EraseProgram.elf 
+   text	   data	    bss	    dec	    hex	filename
+  11696	     52	   1620	  13368	   3438	FLASH_EraseProgram.elf
+Finished building: default.size.stdout
+ 
+
+18:03:50 Build Finished. 0 errors, 0 warnings. (took 222ms)
+

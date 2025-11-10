@@ -1,0 +1,11 @@
+../Core/Src/main.c:80:6:send_uart	1
+../Core/Src/main.c:124:5:main	7
+../Core/Src/main.c:320:6:SystemClock_Config	4
+../Core/Src/main.c:365:13:SystemPower_Config	2
+../Core/Src/main.c:390:13:MX_ICACHE_Init	3
+../Core/Src/main.c:422:13:MX_USART2_UART_Init	5
+../Core/Src/main.c:470:13:MX_GPIO_Init	1
+../Core/Src/main.c:527:17:GetPage	6
+../Core/Src/main.c:550:17:GetBank	1
+../Core/Src/main.c:565:6:HAL_TIM_PeriodElapsedCallback	2
+../Core/Src/main.c:583:6:Error_Handler	1

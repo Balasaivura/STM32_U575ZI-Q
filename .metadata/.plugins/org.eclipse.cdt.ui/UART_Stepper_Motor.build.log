@@ -1,0 +1,10 @@
+10:51:15 **** Incremental Build of configuration Debug for project UART_Stepper_Motor ****
+make -j8 all 
+arm-none-eabi-size  UART_Stepper_Motor.elf 
+   text	   data	    bss	    dec	    hex	filename
+  31652	     37	   1984	  33673	   8389	UART_Stepper_Motor.elf
+Finished building: default.size.stdout
+ 
+
+10:51:15 Build Finished. 0 errors, 0 warnings. (took 216ms)
+

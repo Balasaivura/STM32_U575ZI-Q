@@ -1,0 +1,10 @@
+12:04:41 **** Incremental Build of configuration Debug for project FingerPrint_2 ****
+make -j8 all 
+arm-none-eabi-size  FingerPrint_2.elf 
+   text	   data	    bss	    dec	    hex	filename
+  28936	      9	   1940	  30885	   78a5	FingerPrint_2.elf
+Finished building: default.size.stdout
+ 
+
+12:04:42 Build Finished. 0 errors, 0 warnings. (took 231ms)
+

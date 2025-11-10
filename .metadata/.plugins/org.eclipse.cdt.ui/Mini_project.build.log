@@ -1,0 +1,10 @@
+16:54:18 **** Incremental Build of configuration Debug for project Mini_project ****
+make -j8 all 
+arm-none-eabi-size  Mini_project.elf 
+   text	   data	    bss	    dec	    hex	filename
+  41179	    128	   2576	  43883	   ab6b	Mini_project.elf
+Finished building: default.size.stdout
+ 
+
+16:54:18 Build Finished. 0 errors, 0 warnings. (took 212ms)
+

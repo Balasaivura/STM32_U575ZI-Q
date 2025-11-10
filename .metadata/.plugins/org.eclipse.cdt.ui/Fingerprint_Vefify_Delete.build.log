@@ -1,0 +1,10 @@
+16:49:09 **** Incremental Build of configuration Debug for project Fingerprint_Vefify_Delete ****
+make -j8 all 
+arm-none-eabi-size  Fingerprint_Vefify_Delete.elf 
+   text	   data	    bss	    dec	    hex	filename
+  33407	     92	   2276	  35775	   8bbf	Fingerprint_Vefify_Delete.elf
+Finished building: default.size.stdout
+ 
+
+16:49:10 Build Finished. 0 errors, 0 warnings. (took 211ms)
+
